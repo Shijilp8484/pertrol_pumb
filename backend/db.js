@@ -44,7 +44,7 @@ async function connectDB() {
   try {
     console.log(`Connecting to MongoDB: ${mongoURI}`);
     await mongoose.connect(mongoURI, {
-      serverSelectionTimeoutMS: 3000
+      serverSelectionTimeoutMS: 15000
     });
     console.log('MongoDB connection established successfully!');
     isMockDB = false;
